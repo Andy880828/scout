@@ -1,4 +1,4 @@
-module github.com/Andy880828/personal-lab/scout
+module github.com/Andy880828/scout
 
 go 1.24.7
 

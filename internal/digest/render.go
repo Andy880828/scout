@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // Markdown 輸出適合直接貼進 Claude 對話或筆記的版本。

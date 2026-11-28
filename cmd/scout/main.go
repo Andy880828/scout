@@ -7,7 +7,7 @@ import (
 	"os"
 	"os/signal"
 
-	"github.com/Andy880828/personal-lab/scout/internal/cli"
+	"github.com/Andy880828/scout/internal/cli"
 )
 
 func main() {

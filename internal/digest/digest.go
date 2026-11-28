@@ -13,7 +13,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // MaxItems 是一份 digest 的硬上限。建議 4–7 篇（見 SKILLS.md），

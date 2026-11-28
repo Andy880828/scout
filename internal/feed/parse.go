@@ -15,7 +15,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // excerptMax 是來源摘要保留的字元數。摘要只用來幫排序與 agent 初篩，

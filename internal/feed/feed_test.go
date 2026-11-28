@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 func read(t *testing.T, name string) []byte {

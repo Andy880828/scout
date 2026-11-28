@@ -11,7 +11,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // MinCount：目前時間窗至少要有幾篇文章提到，才列入結果（過濾單篇雜訊）。

@@ -4,9 +4,9 @@ import (
 	"errors"
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
-	"github.com/Andy880828/personal-lab/scout/internal/rank"
-	"github.com/Andy880828/personal-lab/scout/internal/store"
+	"github.com/Andy880828/scout/internal/core"
+	"github.com/Andy880828/scout/internal/rank"
+	"github.com/Andy880828/scout/internal/store"
 )
 
 // Window basis 說明候選時間窗的起點從哪來，回報給 agent。

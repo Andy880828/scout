@@ -1,6 +1,6 @@
 package store
 
-import "github.com/Andy880828/personal-lab/scout/internal/core"
+import "github.com/Andy880828/scout/internal/core"
 
 // HNFrontPageURL 是 Algolia 的 HN 首頁 API，一次請求就拿到分數與留言數。
 const HNFrontPageURL = "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=50"

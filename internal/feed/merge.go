@@ -3,7 +3,7 @@ package feed
 import (
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // MaxEntryAgeDays：發布時間早於此天數的項目不寫入 store。

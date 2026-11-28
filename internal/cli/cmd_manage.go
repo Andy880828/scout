@@ -10,12 +10,12 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
-	"github.com/Andy880828/personal-lab/scout/internal/digest"
-	"github.com/Andy880828/personal-lab/scout/internal/feed"
-	"github.com/Andy880828/personal-lab/scout/internal/rank"
-	"github.com/Andy880828/personal-lab/scout/internal/trends"
-	"github.com/Andy880828/personal-lab/scout/internal/version"
+	"github.com/Andy880828/scout/internal/core"
+	"github.com/Andy880828/scout/internal/digest"
+	"github.com/Andy880828/scout/internal/feed"
+	"github.com/Andy880828/scout/internal/rank"
+	"github.com/Andy880828/scout/internal/trends"
+	"github.com/Andy880828/scout/internal/version"
 )
 
 var sourceIDRe = regexp.MustCompile(`^[a-z0-9][a-z0-9-]{0,39}$`)

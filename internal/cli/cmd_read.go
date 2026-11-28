@@ -9,9 +9,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/Andy880828/personal-lab/scout/internal/digest"
-	"github.com/Andy880828/personal-lab/scout/internal/extract"
-	"github.com/Andy880828/personal-lab/scout/internal/feed"
+	"github.com/Andy880828/scout/internal/digest"
+	"github.com/Andy880828/scout/internal/extract"
+	"github.com/Andy880828/scout/internal/feed"
 )
 
 func readCmd() *Command {

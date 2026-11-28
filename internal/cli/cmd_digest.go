@@ -10,10 +10,10 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
-	"github.com/Andy880828/personal-lab/scout/internal/digest"
-	"github.com/Andy880828/personal-lab/scout/internal/rank"
-	"github.com/Andy880828/personal-lab/scout/internal/store"
+	"github.com/Andy880828/scout/internal/core"
+	"github.com/Andy880828/scout/internal/digest"
+	"github.com/Andy880828/scout/internal/rank"
+	"github.com/Andy880828/scout/internal/store"
 )
 
 func digestCreateCmd() *Command {

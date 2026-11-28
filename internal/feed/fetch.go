@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
-	"github.com/Andy880828/personal-lab/scout/internal/version"
+	"github.com/Andy880828/scout/internal/core"
+	"github.com/Andy880828/scout/internal/version"
 )
 
 const (
@@ -46,7 +46,7 @@ func NewClient() *Client {
 	}
 	return &Client{
 		HTTP:      &http.Client{Timeout: timeout},
-		UserAgent: "scout/" + version.Version + " (personal news radar; +https://github.com/Andy880828/personal-lab)",
+		UserAgent: "scout/" + version.Version + " (personal news radar; +https://github.com/Andy880828/scout)",
 	}
 }
 

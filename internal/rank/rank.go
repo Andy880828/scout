@@ -13,7 +13,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/Andy880828/personal-lab/scout/internal/core"
+	"github.com/Andy880828/scout/internal/core"
 )
 
 // 評分規則。改這些數字就是改排序語意，所以集中在這裡並由 describe 輸出。

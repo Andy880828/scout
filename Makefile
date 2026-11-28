@@ -1,5 +1,5 @@
 BIN      := scout
-PKG      := github.com/Andy880828/personal-lab/scout
+PKG      := github.com/Andy880828/scout
 VERSION  ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo 0.1.0-dev)
 COMMIT   ?= $(shell git rev-parse --short HEAD 2>/dev/null || echo none)
 LDFLAGS  := -s -w -X $(PKG)/internal/version.Version=$(VERSION) -X $(PKG)/internal/version.Commit=$(COMMIT)
